@@ -1,0 +1,70 @@
+/* Global Styling */
+body {
+ background-color: #e7ecef;
+ font-family: Arial, Arial, Helvetica, sans-serif;
+}
+
+
+/* Header and Navigation Styling */
+header  {
+    background-color: #274c77;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu {
+    list-style: none; 
+    display: inline-flex;
+    gap: 20px;
+}
+
+a:hover{
+    color: yellow; 
+}
+
+h2{
+    color: #274c77;
+    font-weight: bold;
+}
+
+/* Section Styling */
+/* shorthand - padding: top right bottom left; */
+
+.main-containers{
+    color: black;
+    background-color: white;
+    padding: 5px 10px 20px 20px;
+    margin: 20px 20px 10px 20px;
+    border-radius: 10px;
+}
+
+/* Picture Sytling */
+img {
+     border-radius: 10px;
+     margin: 50px;
+     max-width: 100%;
+     height: auto;
+
+}
+
+/* CodeCraft ID Styling */
+
+#single-change{
+
+    color: red;
+}
+
+/* Footer */
+
+footer {
+
+    color:black;
+    text-align: center;
+}
+
